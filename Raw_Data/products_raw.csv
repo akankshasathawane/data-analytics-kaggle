@@ -1,0 +1,551 @@
+product_id,product_name,category
+101,Product_321,Electronics
+102,Product_171,Office Supplies
+103,Product_393,Furniture
+104,Product_174,Electronics
+105,Product_57,Furniture
+106,Product_113,Electronics
+107,Product_251,Furniture
+108,Product_225,Electronics
+109,Product_400,Office Supplies
+110,Product_309,Office Supplies
+111,Product_267,Electronics
+112,Product_96,Electronics
+113,Product_94,Office Supplies
+114,Product_185,Office Supplies
+115,Product_382,Office Supplies
+116,Product_3,Electronics
+117,Product_296,Electronics
+118,Product_121,Furniture
+119,Product_300,Office Supplies
+120,Product_359,Electronics
+121,Product_232,Furniture
+122,Product_81,Furniture
+123,Product_12,Office Supplies
+124,Product_281,Office Supplies
+125,Product_163,Furniture
+126,Product_178,Furniture
+127,Product_325,Office Supplies
+128,Product_329,Furniture
+129,Product_256,Office Supplies
+130,Product_165,Office Supplies
+131,Product_45,Office Supplies
+132,Product_95,Office Supplies
+133,Product_118,Office Supplies
+134,Product_180,Office Supplies
+135,Product_70,Electronics
+136,Product_164,Electronics
+137,Product_328,Electronics
+138,Product_390,Electronics
+139,Product_40,Furniture
+140,Product_183,Office Supplies
+141,Product_263,Electronics
+142,Product_158,Electronics
+143,Product_113,Furniture
+144,Product_296,Office Supplies
+145,Product_170,Furniture
+146,Product_283,Electronics
+147,Product_98,Office Supplies
+148,Product_58,Electronics
+149,Product_349,Office Supplies
+150,Product_374,Furniture
+151,Product_47,Electronics
+152,Product_24,Electronics
+153,Product_345,Furniture
+154,Product_159,Electronics
+155,Product_343,Office Supplies
+156,Product_201,Electronics
+157,Product_218,Office Supplies
+158,Product_17,Office Supplies
+159,Product_393,Office Supplies
+160,Product_266,Furniture
+161,Product_313,Electronics
+162,Product_93,Electronics
+163,Product_307,Office Supplies
+164,Product_286,Electronics
+165,Product_27,Office Supplies
+166,Product_307,Office Supplies
+167,Product_9,Office Supplies
+168,Product_77,Office Supplies
+169,Product_189,Electronics
+170,Product_127,Electronics
+171,Product_112,Office Supplies
+172,Product_226,Furniture
+173,Product_363,Electronics
+174,Product_326,Office Supplies
+175,Product_45,Office Supplies
+176,Product_242,Furniture
+177,Product_109,Electronics
+178,Product_7,Electronics
+179,Product_271,Office Supplies
+180,Product_106,Electronics
+181,Product_4,Office Supplies
+182,Product_86,Furniture
+183,Product_66,Electronics
+184,Product_1,Office Supplies
+185,Product_116,Office Supplies
+186,Product_278,Furniture
+187,Product_167,Office Supplies
+188,Product_347,Electronics
+189,Product_37,Office Supplies
+190,Product_399,Furniture
+191,Product_359,Electronics
+192,Product_260,Furniture
+193,Product_241,Office Supplies
+194,Product_259,Furniture
+195,Product_97,Furniture
+196,Product_231,Electronics
+197,Product_366,Office Supplies
+198,Product_97,Electronics
+199,Product_141,Office Supplies
+200,Product_63,Furniture
+201,Product_315,Office Supplies
+202,Product_193,Furniture
+203,Product_23,Office Supplies
+204,Product_384,Office Supplies
+205,Product_172,Furniture
+206,Product_230,Office Supplies
+207,Product_120,Furniture
+208,Product_201,Furniture
+209,Product_324,Electronics
+210,Product_311,Furniture
+211,Product_207,Office Supplies
+212,Product_96,Office Supplies
+213,Product_350,Furniture
+214,Product_59,Office Supplies
+215,Product_119,Electronics
+216,Product_262,Office Supplies
+217,Product_389,Electronics
+218,Product_175,Furniture
+219,Product_346,Electronics
+220,Product_338,Office Supplies
+221,Product_308,Office Supplies
+222,Product_316,Office Supplies
+223,Product_400,Furniture
+224,Product_349,Electronics
+225,Product_383,Office Supplies
+226,Product_315,Furniture
+227,Product_92,Furniture
+228,Product_325,Office Supplies
+229,Product_33,Electronics
+230,Product_270,Electronics
+231,Product_330,Electronics
+232,Product_187,Office Supplies
+233,Product_246,Furniture
+234,Product_244,Electronics
+235,Product_123,Furniture
+236,Product_314,Furniture
+237,Product_271,Office Supplies
+238,Product_366,Office Supplies
+239,Product_293,Office Supplies
+240,Product_102,Furniture
+241,Product_5,Electronics
+242,Product_176,Electronics
+243,Product_122,Office Supplies
+244,Product_33,Electronics
+245,Product_92,Furniture
+246,Product_58,Office Supplies
+247,Product_398,Electronics
+248,Product_331,Office Supplies
+249,Product_86,Furniture
+250,Product_285,Electronics
+251,Product_340,Office Supplies
+252,Product_394,Electronics
+253,Product_128,Furniture
+254,Product_7,Furniture
+255,Product_71,Electronics
+256,Product_290,Electronics
+257,Product_383,Office Supplies
+258,Product_182,Furniture
+259,Product_387,Electronics
+260,Product_252,Electronics
+261,Product_39,Electronics
+262,Product_230,Office Supplies
+263,Product_133,Office Supplies
+264,Product_305,Office Supplies
+265,Product_2,Electronics
+266,Product_397,Electronics
+267,Product_170,Office Supplies
+268,Product_60,Electronics
+269,Product_173,Electronics
+270,Product_223,Office Supplies
+271,Product_277,Furniture
+272,Product_81,Electronics
+273,Product_195,Furniture
+274,Product_291,Electronics
+275,Product_224,Electronics
+276,Product_391,Furniture
+277,Product_352,Electronics
+278,Product_237,Electronics
+279,Product_37,Office Supplies
+280,Product_158,Electronics
+281,Product_249,Electronics
+282,Product_278,Furniture
+283,Product_35,Electronics
+284,Product_336,Furniture
+285,Product_43,Furniture
+286,Product_134,Electronics
+287,Product_70,Office Supplies
+288,Product_332,Office Supplies
+289,Product_6,Office Supplies
+290,Product_353,Electronics
+291,Product_6,Furniture
+292,Product_329,Electronics
+293,Product_329,Furniture
+294,Product_68,Electronics
+295,Product_330,Furniture
+296,Product_34,Office Supplies
+297,Product_240,Electronics
+298,Product_79,Office Supplies
+299,Product_6,Electronics
+300,Product_210,Furniture
+301,Product_38,Furniture
+302,Product_350,Office Supplies
+303,Product_367,Electronics
+304,Product_233,Furniture
+305,Product_351,Furniture
+306,Product_356,Office Supplies
+307,Product_169,Furniture
+308,Product_238,Furniture
+309,Product_79,Electronics
+310,Product_318,Furniture
+311,Product_293,Electronics
+312,Product_134,Furniture
+313,Product_79,Electronics
+314,Product_148,Office Supplies
+315,Product_185,Furniture
+316,Product_109,Electronics
+317,Product_64,Furniture
+318,Product_242,Office Supplies
+319,Product_117,Office Supplies
+320,Product_175,Electronics
+321,Product_368,Furniture
+322,Product_31,Furniture
+323,Product_180,Electronics
+324,Product_377,Furniture
+325,Product_157,Furniture
+326,Product_189,Office Supplies
+327,Product_192,Electronics
+328,Product_258,Furniture
+329,Product_198,Furniture
+330,Product_171,Furniture
+331,Product_244,Office Supplies
+332,Product_301,Furniture
+333,Product_267,Furniture
+334,Product_51,Electronics
+335,Product_350,Office Supplies
+336,Product_272,Office Supplies
+337,Product_386,Furniture
+338,Product_146,Electronics
+339,Product_313,Electronics
+340,Product_302,Furniture
+341,Product_381,Office Supplies
+342,Product_301,Electronics
+343,Product_311,Electronics
+344,Product_128,Office Supplies
+345,Product_73,Furniture
+346,Product_30,Office Supplies
+347,Product_32,Office Supplies
+348,Product_236,Office Supplies
+349,Product_107,Electronics
+350,Product_399,Furniture
+351,Product_261,Furniture
+352,Product_358,Office Supplies
+353,Product_79,Electronics
+354,Product_332,Office Supplies
+355,Product_44,Office Supplies
+356,Product_335,Office Supplies
+357,Product_350,Electronics
+358,Product_269,Office Supplies
+359,Product_359,Electronics
+360,Product_40,Furniture
+361,Product_389,Office Supplies
+362,Product_150,Furniture
+363,Product_388,Furniture
+364,Product_247,Furniture
+365,Product_128,Electronics
+366,Product_11,Office Supplies
+367,Product_273,Electronics
+368,Product_367,Furniture
+369,Product_397,Office Supplies
+370,Product_153,Office Supplies
+371,Product_95,Office Supplies
+372,Product_348,Electronics
+373,Product_344,Furniture
+374,Product_136,Electronics
+375,Product_211,Furniture
+376,Product_154,Office Supplies
+377,Product_12,Furniture
+378,Product_146,Electronics
+379,Product_175,Electronics
+380,Product_231,Office Supplies
+381,Product_150,Electronics
+382,Product_107,Furniture
+383,Product_156,Office Supplies
+384,Product_167,Electronics
+385,Product_253,Electronics
+386,Product_365,Office Supplies
+387,Product_93,Electronics
+388,Product_126,Office Supplies
+389,Product_113,Office Supplies
+390,Product_56,Furniture
+391,Product_383,Furniture
+392,Product_78,Furniture
+393,Product_280,Office Supplies
+394,Product_28,Furniture
+395,Product_208,Office Supplies
+396,Product_160,Electronics
+397,Product_178,Office Supplies
+398,Product_2,Office Supplies
+399,Product_42,Office Supplies
+400,Product_70,Office Supplies
+401,Product_319,Office Supplies
+402,Product_122,Office Supplies
+403,Product_200,Office Supplies
+404,Product_40,Electronics
+405,Product_118,Electronics
+406,Product_95,Furniture
+407,Product_289,Furniture
+408,Product_112,Furniture
+409,Product_183,Electronics
+410,Product_144,Electronics
+411,Product_155,Electronics
+412,Product_355,Office Supplies
+413,Product_50,Furniture
+414,Product_297,Office Supplies
+415,Product_254,Electronics
+416,Product_268,Furniture
+417,Product_138,Furniture
+418,Product_297,Office Supplies
+419,Product_173,Electronics
+420,Product_367,Furniture
+421,Product_154,Office Supplies
+422,Product_249,Office Supplies
+423,Product_90,Office Supplies
+424,Product_375,Office Supplies
+425,Product_261,Furniture
+426,Product_255,Electronics
+427,Product_191,Electronics
+428,Product_4,Office Supplies
+429,Product_84,Electronics
+430,Product_38,Electronics
+431,Product_103,Electronics
+432,Product_146,Office Supplies
+433,Product_308,Office Supplies
+434,Product_326,Furniture
+435,Product_120,Furniture
+436,Product_381,Office Supplies
+437,Product_50,Office Supplies
+438,Product_352,Office Supplies
+439,Product_189,Furniture
+440,Product_389,Furniture
+441,Product_69,Furniture
+442,Product_7,Furniture
+443,Product_377,Electronics
+444,Product_226,Office Supplies
+445,Product_144,Furniture
+446,Product_338,Furniture
+447,Product_182,Office Supplies
+448,Product_281,Office Supplies
+449,Product_26,Furniture
+450,Product_220,Office Supplies
+451,Product_86,Furniture
+452,Product_353,Furniture
+453,Product_160,Furniture
+454,Product_27,Office Supplies
+455,Product_2,Electronics
+456,Product_73,Office Supplies
+457,Product_301,Electronics
+458,Product_184,Office Supplies
+459,Product_34,Furniture
+460,Product_334,Furniture
+461,Product_270,Electronics
+462,Product_202,Office Supplies
+463,Product_137,Electronics
+464,Product_162,Office Supplies
+465,Product_163,Office Supplies
+466,Product_186,Office Supplies
+467,Product_361,Office Supplies
+468,Product_34,Electronics
+469,Product_135,Office Supplies
+470,Product_259,Furniture
+471,Product_99,Furniture
+472,Product_314,Furniture
+473,Product_146,Furniture
+474,Product_363,Furniture
+475,Product_107,Office Supplies
+476,Product_1,Office Supplies
+477,Product_373,Office Supplies
+478,Product_238,Electronics
+479,Product_53,Furniture
+480,Product_248,Electronics
+481,Product_38,Electronics
+482,Product_246,Electronics
+483,Product_236,Furniture
+484,Product_140,Furniture
+485,Product_284,Furniture
+486,Product_50,Furniture
+487,Product_6,Electronics
+488,Product_328,Electronics
+489,Product_17,Furniture
+490,Product_4,Furniture
+491,Product_370,Furniture
+492,Product_342,Furniture
+493,Product_4,Furniture
+494,Product_47,Office Supplies
+495,Product_131,Electronics
+496,Product_70,Electronics
+497,Product_343,Furniture
+498,Product_11,Electronics
+499,Product_252,Electronics
+500,Product_321,Furniture
+501,Product_239,Electronics
+502,Product_216,Furniture
+503,Product_153,Furniture
+504,Product_245,Office Supplies
+505,Product_60,Electronics
+506,Product_52,Electronics
+507,Product_201,Office Supplies
+508,Product_31,Furniture
+509,Product_334,Furniture
+510,Product_29,Office Supplies
+511,Product_209,Office Supplies
+512,Product_347,Furniture
+513,Product_231,Furniture
+514,Product_275,Furniture
+515,Product_104,Office Supplies
+516,Product_157,Electronics
+517,Product_7,Office Supplies
+518,Product_343,Electronics
+519,Product_361,Office Supplies
+520,Product_135,Furniture
+521,Product_305,Furniture
+522,Product_353,Office Supplies
+523,Product_189,Office Supplies
+524,Product_218,Electronics
+525,Product_141,Furniture
+526,Product_135,Office Supplies
+527,Product_184,Furniture
+528,Product_351,Office Supplies
+529,Product_112,Furniture
+530,Product_225,Furniture
+531,Product_166,Furniture
+532,Product_226,Office Supplies
+533,Product_263,Office Supplies
+534,Product_336,Electronics
+535,Product_88,Office Supplies
+536,Product_99,Furniture
+537,Product_353,Furniture
+538,Product_114,Office Supplies
+539,Product_170,Office Supplies
+540,Product_363,Office Supplies
+541,Product_182,Furniture
+542,Product_237,Office Supplies
+543,Product_385,Furniture
+544,Product_332,Furniture
+545,Product_129,Office Supplies
+546,Product_273,Office Supplies
+547,Product_72,Office Supplies
+548,Product_96,Electronics
+549,Product_399,Electronics
+550,Product_22,Office Supplies
+551,Product_136,Office Supplies
+552,Product_322,Electronics
+553,Product_248,Furniture
+554,Product_12,Furniture
+555,Product_373,Office Supplies
+556,Product_114,Electronics
+557,Product_350,Furniture
+558,Product_189,Office Supplies
+559,Product_187,Office Supplies
+560,Product_382,Office Supplies
+561,Product_203,Office Supplies
+562,Product_9,Furniture
+563,Product_375,Office Supplies
+564,Product_319,Electronics
+565,Product_387,Office Supplies
+566,Product_169,Office Supplies
+567,Product_251,Office Supplies
+568,Product_117,Furniture
+569,Product_317,Furniture
+570,Product_10,Office Supplies
+571,Product_40,Office Supplies
+572,Product_178,Furniture
+573,Product_331,Electronics
+574,Product_227,Electronics
+575,Product_166,Furniture
+576,Product_347,Office Supplies
+577,Product_252,Electronics
+578,Product_147,Furniture
+579,Product_314,Office Supplies
+580,Product_161,Furniture
+581,Product_301,Furniture
+582,Product_165,Electronics
+583,Product_5,Furniture
+584,Product_139,Furniture
+585,Product_391,Electronics
+586,Product_357,Furniture
+587,Product_233,Furniture
+588,Product_49,Electronics
+589,Product_62,Electronics
+590,Product_388,Electronics
+591,Product_103,Furniture
+592,Product_61,Furniture
+593,Product_356,Office Supplies
+594,Product_26,Electronics
+595,Product_8,Electronics
+596,Product_294,Furniture
+597,Product_292,Electronics
+598,Product_170,Furniture
+599,Product_311,Office Supplies
+600,Product_200,Office Supplies
+601,Product_255,Electronics
+602,Product_270,Electronics
+603,Product_278,Electronics
+604,Product_387,Electronics
+605,Product_334,Furniture
+606,Product_140,Office Supplies
+607,Product_17,Electronics
+608,Product_142,Electronics
+609,Product_212,Electronics
+610,Product_327,Furniture
+611,Product_280,Office Supplies
+612,Product_166,Office Supplies
+613,Product_35,Office Supplies
+614,Product_78,Furniture
+615,Product_45,Office Supplies
+616,Product_290,Office Supplies
+617,Product_287,Electronics
+618,Product_314,Electronics
+619,Product_240,Furniture
+620,Product_215,Electronics
+577,Product_253,Furniture
+207,Product_285,Office Supplies
+167,Product_108,Office Supplies
+533,Product_18,Electronics
+612,Product_212,Office Supplies
+501,Product_79,Electronics
+136,Product_386,Furniture
+620,Product_342,Office Supplies
+560,Product_90,Electronics
+275,Product_233,Office Supplies
+281,Product_22,Electronics
+296,Product_329,Electronics
+167,Product_73,Electronics
+329,Product_213,Furniture
+494,Product_161,Furniture
+448,Product_323,Furniture
+285,Product_202,Office Supplies
+287,Product_323,Furniture
+407,Product_372,Office Supplies
+512,Product_191,Electronics
+146,Product_138,Furniture
+598,Product_94,Office Supplies
+272,Product_294,Office Supplies
+259,Product_45,Office Supplies
+348,Product_52,Electronics
+595,Product_400,Electronics
+357,Product_360,Electronics
+146,Product_324,Office Supplies
+221,Product_1,Office Supplies
+449,Product_122,Furniture

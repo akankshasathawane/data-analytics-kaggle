@@ -1,0 +1,551 @@
+customer_id,customer_name,region
+1,Customer_191,Gujarat
+2,Customer_110,West Bengal
+3,Customer_200,West Bengal
+4,Customer_224,West Bengal
+5,Customer_480,Delhi
+6,Customer_173,Delhi
+7,Customer_339,Rajasthan
+8,Customer_59,Rajasthan
+9,Customer_366,Maharashtra
+10,Customer_460,Gujarat
+11,Customer_23,Karnataka
+12,Customer_182,West Bengal
+13,Customer_40,West Bengal
+14,Customer_141,Gujarat
+15,Customer_437,Gujarat
+16,Customer_192,Karnataka
+17,Customer_216,Gujarat
+18,Customer_283,West Bengal
+19,Customer_177,Gujarat
+20,Customer_253,Karnataka
+21,Customer_285,Gujarat
+22,Customer_166,Karnataka
+23,Customer_52,Delhi
+24,Customer_319,Maharashtra
+25,Customer_275,Karnataka
+26,Customer_22,Karnataka
+27,Customer_96,Gujarat
+28,Customer_60,Tamil Nadu
+29,Customer_245,West Bengal
+30,Customer_364,West Bengal
+31,Customer_280,Rajasthan
+32,Customer_154,Karnataka
+33,Customer_394,Rajasthan
+34,Customer_158,Gujarat
+35,Customer_454,Delhi
+36,Customer_39,West Bengal
+37,Customer_461,Gujarat
+38,Customer_465,Gujarat
+39,Customer_41,Karnataka
+40,Customer_346,West Bengal
+41,Customer_19,Maharashtra
+42,Customer_487,Delhi
+43,Customer_190,Rajasthan
+44,Customer_246,Maharashtra
+45,Customer_2,Delhi
+46,Customer_77,West Bengal
+47,Customer_421,Karnataka
+48,Customer_137,Maharashtra
+49,Customer_494,Karnataka
+50,Customer_117,Maharashtra
+51,Customer_307,Tamil Nadu
+52,Customer_195,Maharashtra
+53,Customer_119,Karnataka
+54,Customer_422,Gujarat
+55,Customer_20,West Bengal
+56,Customer_205,Maharashtra
+57,Customer_380,Karnataka
+58,Customer_163,Delhi
+59,Customer_251,Maharashtra
+60,Customer_116,West Bengal
+61,Customer_478,Tamil Nadu
+62,Customer_307,West Bengal
+63,Customer_423,West Bengal
+64,Customer_178,Gujarat
+65,Customer_318,Gujarat
+66,Customer_349,Maharashtra
+67,Customer_73,Delhi
+68,Customer_494,Tamil Nadu
+69,Customer_400,Karnataka
+70,Customer_181,Rajasthan
+71,Customer_195,Rajasthan
+72,Customer_244,Rajasthan
+73,Customer_327,Delhi
+74,Customer_353,Rajasthan
+75,Customer_341,Maharashtra
+76,Customer_408,Tamil Nadu
+77,Customer_58,Tamil Nadu
+78,Customer_306,Maharashtra
+79,Customer_382,Delhi
+80,Customer_259,Karnataka
+81,Customer_472,Maharashtra
+82,Customer_466,Delhi
+83,Customer_268,Delhi
+84,Customer_105,West Bengal
+85,Customer_353,Gujarat
+86,Customer_442,Karnataka
+87,Customer_138,Maharashtra
+88,Customer_421,Rajasthan
+89,Customer_247,Maharashtra
+90,Customer_394,Delhi
+91,Customer_23,Gujarat
+92,Customer_117,West Bengal
+93,Customer_396,Delhi
+94,Customer_276,Tamil Nadu
+95,Customer_43,Karnataka
+96,Customer_95,West Bengal
+97,Customer_435,Gujarat
+98,Customer_315,Tamil Nadu
+99,Customer_437,Tamil Nadu
+100,Customer_98,Karnataka
+101,Customer_397,Karnataka
+102,Customer_174,Gujarat
+103,Customer_381,Karnataka
+104,Customer_110,Rajasthan
+105,Customer_45,Gujarat
+106,Customer_98,Gujarat
+107,Customer_300,Gujarat
+108,Customer_22,Gujarat
+109,Customer_375,Tamil Nadu
+110,Customer_467,Rajasthan
+111,Customer_284,Rajasthan
+112,Customer_36,Rajasthan
+113,Customer_382,West Bengal
+114,Customer_414,Gujarat
+115,Customer_61,Tamil Nadu
+116,Customer_86,West Bengal
+117,Customer_37,West Bengal
+118,Customer_448,Gujarat
+119,Customer_336,Maharashtra
+120,Customer_349,West Bengal
+121,Customer_48,Maharashtra
+122,Customer_171,Delhi
+123,Customer_406,Gujarat
+124,Customer_321,Gujarat
+125,Customer_382,Karnataka
+126,Customer_175,Delhi
+127,Customer_473,Tamil Nadu
+128,Customer_13,Gujarat
+129,Customer_151,Delhi
+130,Customer_267,Tamil Nadu
+131,Customer_67,Maharashtra
+132,Customer_270,Rajasthan
+133,Customer_431,Rajasthan
+134,Customer_446,Delhi
+135,Customer_357,Rajasthan
+136,Customer_290,Maharashtra
+137,Customer_41,Gujarat
+138,Customer_15,Tamil Nadu
+139,Customer_96,Maharashtra
+140,Customer_295,Tamil Nadu
+141,Customer_440,Karnataka
+142,Customer_234,Rajasthan
+143,Customer_215,Karnataka
+144,Customer_166,Gujarat
+145,Customer_281,Delhi
+146,Customer_140,Karnataka
+147,Customer_219,Delhi
+148,Customer_17,Maharashtra
+149,Customer_325,Rajasthan
+150,Customer_148,Delhi
+151,Customer_66,Delhi
+152,Customer_66,Rajasthan
+153,Customer_354,Gujarat
+154,Customer_431,West Bengal
+155,Customer_392,Gujarat
+156,Customer_449,Tamil Nadu
+157,Customer_137,West Bengal
+158,Customer_333,Maharashtra
+159,Customer_73,Rajasthan
+160,Customer_381,Rajasthan
+161,Customer_444,Maharashtra
+162,Customer_415,Delhi
+163,Customer_379,Delhi
+164,Customer_274,Maharashtra
+165,Customer_21,Maharashtra
+166,Customer_105,Maharashtra
+167,Customer_431,Tamil Nadu
+168,Customer_315,Karnataka
+169,Customer_208,Delhi
+170,Customer_356,West Bengal
+171,Customer_300,West Bengal
+172,Customer_100,West Bengal
+173,Customer_463,Delhi
+174,Customer_485,Maharashtra
+175,Customer_383,West Bengal
+176,Customer_162,Karnataka
+177,Customer_98,West Bengal
+178,Customer_38,Maharashtra
+179,Customer_485,Karnataka
+180,Customer_391,West Bengal
+181,Customer_370,Tamil Nadu
+182,Customer_385,Tamil Nadu
+183,Customer_450,Karnataka
+184,Customer_128,West Bengal
+185,Customer_435,Rajasthan
+186,Customer_150,Maharashtra
+187,Customer_287,Delhi
+188,Customer_441,Delhi
+189,Customer_401,Tamil Nadu
+190,Customer_381,Karnataka
+191,Customer_341,Rajasthan
+192,Customer_211,West Bengal
+193,Customer_241,Karnataka
+194,Customer_89,West Bengal
+195,Customer_195,Gujarat
+196,Customer_497,Gujarat
+197,Customer_457,West Bengal
+198,Customer_141,Maharashtra
+199,Customer_379,Karnataka
+200,Customer_177,Maharashtra
+201,Customer_371,West Bengal
+202,Customer_32,Maharashtra
+203,Customer_364,Gujarat
+204,Customer_124,Tamil Nadu
+205,Customer_89,Delhi
+206,Customer_330,Delhi
+207,Customer_344,Rajasthan
+208,Customer_327,Karnataka
+209,Customer_431,Delhi
+210,Customer_306,Tamil Nadu
+211,Customer_84,Rajasthan
+212,Customer_393,Delhi
+213,Customer_395,Maharashtra
+214,Customer_427,Tamil Nadu
+215,Customer_269,Karnataka
+216,Customer_383,Delhi
+217,Customer_382,Tamil Nadu
+218,Customer_334,Tamil Nadu
+219,Customer_376,West Bengal
+220,Customer_371,Rajasthan
+221,Customer_322,Karnataka
+222,Customer_152,Maharashtra
+223,Customer_483,West Bengal
+224,Customer_267,Maharashtra
+225,Customer_276,Delhi
+226,Customer_397,Maharashtra
+227,Customer_465,Rajasthan
+228,Customer_30,Rajasthan
+229,Customer_79,Delhi
+230,Customer_498,Karnataka
+231,Customer_432,West Bengal
+232,Customer_184,Rajasthan
+233,Customer_37,Rajasthan
+234,Customer_203,Tamil Nadu
+235,Customer_209,Delhi
+236,Customer_74,Rajasthan
+237,Customer_469,Tamil Nadu
+238,Customer_344,Karnataka
+239,Customer_391,West Bengal
+240,Customer_178,Tamil Nadu
+241,Customer_47,Tamil Nadu
+242,Customer_155,Maharashtra
+243,Customer_342,Gujarat
+244,Customer_378,West Bengal
+245,Customer_315,Karnataka
+246,Customer_208,Gujarat
+247,Customer_209,Tamil Nadu
+248,Customer_268,Gujarat
+249,Customer_446,Gujarat
+250,Customer_63,Maharashtra
+251,Customer_266,Delhi
+252,Customer_138,Rajasthan
+253,Customer_399,Gujarat
+254,Customer_165,Karnataka
+255,Customer_226,Maharashtra
+256,Customer_337,Maharashtra
+257,Customer_15,Karnataka
+258,Customer_200,Karnataka
+259,Customer_481,Karnataka
+260,Customer_181,Tamil Nadu
+261,Customer_330,Tamil Nadu
+262,Customer_429,Karnataka
+263,Customer_139,Tamil Nadu
+264,Customer_243,Karnataka
+265,Customer_17,West Bengal
+266,Customer_428,Delhi
+267,Customer_43,Tamil Nadu
+268,Customer_161,West Bengal
+269,Customer_75,Gujarat
+270,Customer_376,Gujarat
+271,Customer_286,West Bengal
+272,Customer_34,West Bengal
+273,Customer_469,Gujarat
+274,Customer_492,Tamil Nadu
+275,Customer_69,Rajasthan
+276,Customer_22,Delhi
+277,Customer_478,Delhi
+278,Customer_439,Rajasthan
+279,Customer_91,Tamil Nadu
+280,Customer_245,Maharashtra
+281,Customer_14,Gujarat
+282,Customer_362,Karnataka
+283,Customer_147,Maharashtra
+284,Customer_209,Gujarat
+285,Customer_41,Gujarat
+286,Customer_295,West Bengal
+287,Customer_151,Maharashtra
+288,Customer_85,West Bengal
+289,Customer_30,Rajasthan
+290,Customer_37,West Bengal
+291,Customer_18,Tamil Nadu
+292,Customer_305,Delhi
+293,Customer_131,West Bengal
+294,Customer_357,Gujarat
+295,Customer_218,Gujarat
+296,Customer_71,West Bengal
+297,Customer_410,Delhi
+298,Customer_74,Tamil Nadu
+299,Customer_337,West Bengal
+300,Customer_361,Gujarat
+301,Customer_370,Rajasthan
+302,Customer_256,Maharashtra
+303,Customer_337,Tamil Nadu
+304,Customer_78,Maharashtra
+305,Customer_235,West Bengal
+306,Customer_480,Delhi
+307,Customer_369,Rajasthan
+308,Customer_394,Maharashtra
+309,Customer_58,Gujarat
+310,Customer_490,Delhi
+311,Customer_427,Gujarat
+312,Customer_155,Rajasthan
+313,Customer_438,Gujarat
+314,Customer_220,Tamil Nadu
+315,Customer_85,Rajasthan
+316,Customer_398,Maharashtra
+317,Customer_257,Gujarat
+318,Customer_492,Gujarat
+319,Customer_485,Maharashtra
+320,Customer_364,Maharashtra
+321,Customer_5,Gujarat
+322,Customer_372,Maharashtra
+323,Customer_278,Rajasthan
+324,Customer_402,Rajasthan
+325,Customer_446,Rajasthan
+326,Customer_120,Karnataka
+327,Customer_95,West Bengal
+328,Customer_458,Gujarat
+329,Customer_412,West Bengal
+330,Customer_449,Gujarat
+331,Customer_39,Delhi
+332,Customer_397,Delhi
+333,Customer_72,Tamil Nadu
+334,Customer_1,Gujarat
+335,Customer_438,Karnataka
+336,Customer_28,Karnataka
+337,Customer_455,Karnataka
+338,Customer_207,Delhi
+339,Customer_128,Karnataka
+340,Customer_282,Delhi
+341,Customer_496,Maharashtra
+342,Customer_469,Delhi
+343,Customer_237,Tamil Nadu
+344,Customer_465,Gujarat
+345,Customer_249,Tamil Nadu
+346,Customer_156,Tamil Nadu
+347,Customer_302,Karnataka
+348,Customer_453,Karnataka
+349,Customer_190,Maharashtra
+350,Customer_93,Maharashtra
+351,Customer_390,Karnataka
+352,Customer_302,Maharashtra
+353,Customer_369,Maharashtra
+354,Customer_68,Delhi
+355,Customer_242,Tamil Nadu
+356,Customer_102,Maharashtra
+357,Customer_12,Rajasthan
+358,Customer_144,Delhi
+359,Customer_270,Delhi
+360,Customer_347,Karnataka
+361,Customer_203,Gujarat
+362,Customer_237,West Bengal
+363,Customer_100,Gujarat
+364,Customer_413,Delhi
+365,Customer_43,Gujarat
+366,Customer_65,Karnataka
+367,Customer_361,Maharashtra
+368,Customer_16,Rajasthan
+369,Customer_175,Karnataka
+370,Customer_368,Delhi
+371,Customer_110,Delhi
+372,Customer_126,Delhi
+373,Customer_340,Maharashtra
+374,Customer_416,West Bengal
+375,Customer_162,Maharashtra
+376,Customer_292,Rajasthan
+377,Customer_232,Rajasthan
+378,Customer_29,Maharashtra
+379,Customer_51,Delhi
+380,Customer_481,Rajasthan
+381,Customer_163,Rajasthan
+382,Customer_295,Delhi
+383,Customer_449,Delhi
+384,Customer_106,Tamil Nadu
+385,Customer_497,Gujarat
+386,Customer_49,Maharashtra
+387,Customer_432,Rajasthan
+388,Customer_354,Delhi
+389,Customer_131,Rajasthan
+390,Customer_132,Karnataka
+391,Customer_108,Delhi
+392,Customer_370,Karnataka
+393,Customer_260,Rajasthan
+394,Customer_127,Maharashtra
+395,Customer_6,Karnataka
+396,Customer_10,Gujarat
+397,Customer_8,Gujarat
+398,Customer_403,Gujarat
+399,Customer_455,Gujarat
+400,Customer_28,West Bengal
+401,Customer_160,Delhi
+402,Customer_443,Tamil Nadu
+403,Customer_357,Maharashtra
+404,Customer_233,Delhi
+405,Customer_493,Karnataka
+406,Customer_435,Karnataka
+407,Customer_220,Maharashtra
+408,Customer_243,Karnataka
+409,Customer_349,Delhi
+410,Customer_270,Tamil Nadu
+411,Customer_183,Karnataka
+412,Customer_367,Maharashtra
+413,Customer_354,Gujarat
+414,Customer_44,Delhi
+415,Customer_443,Gujarat
+416,Customer_339,Maharashtra
+417,Customer_496,Karnataka
+418,Customer_293,West Bengal
+419,Customer_140,Gujarat
+420,Customer_415,Karnataka
+421,Customer_379,Karnataka
+422,Customer_391,Maharashtra
+423,Customer_56,Gujarat
+424,Customer_336,Delhi
+425,Customer_271,Maharashtra
+426,Customer_313,Delhi
+427,Customer_368,Tamil Nadu
+428,Customer_100,West Bengal
+429,Customer_496,West Bengal
+430,Customer_218,Delhi
+431,Customer_214,Delhi
+432,Customer_370,Rajasthan
+433,Customer_201,Delhi
+434,Customer_303,Gujarat
+435,Customer_349,Delhi
+436,Customer_313,Rajasthan
+437,Customer_116,Tamil Nadu
+438,Customer_450,Karnataka
+439,Customer_69,Delhi
+440,Customer_258,Karnataka
+441,Customer_490,Delhi
+442,Customer_329,Karnataka
+443,Customer_230,Karnataka
+444,Customer_444,Tamil Nadu
+445,Customer_63,Gujarat
+446,Customer_239,Maharashtra
+447,Customer_276,Karnataka
+448,Customer_41,Rajasthan
+449,Customer_173,Delhi
+450,Customer_301,Gujarat
+451,Customer_19,Tamil Nadu
+452,Customer_261,Delhi
+453,Customer_469,Tamil Nadu
+454,Customer_366,West Bengal
+455,Customer_20,Gujarat
+456,Customer_52,Gujarat
+457,Customer_46,Rajasthan
+458,Customer_270,West Bengal
+459,Customer_197,Maharashtra
+460,Customer_94,Tamil Nadu
+461,Customer_250,Delhi
+462,Customer_291,Maharashtra
+463,Customer_281,Rajasthan
+464,Customer_194,Gujarat
+465,Customer_445,Tamil Nadu
+466,Customer_220,Rajasthan
+467,Customer_11,Rajasthan
+468,Customer_4,Tamil Nadu
+469,Customer_323,West Bengal
+470,Customer_377,West Bengal
+471,Customer_251,Delhi
+472,Customer_128,Tamil Nadu
+473,Customer_108,West Bengal
+474,Customer_34,Maharashtra
+475,Customer_387,Maharashtra
+476,Customer_94,West Bengal
+477,Customer_14,Delhi
+478,Customer_220,Karnataka
+479,Customer_238,Delhi
+480,Customer_92,West Bengal
+481,Customer_430,Tamil Nadu
+482,Customer_61,West Bengal
+483,Customer_10,Karnataka
+484,Customer_1,Rajasthan
+485,Customer_21,Karnataka
+486,Customer_184,Maharashtra
+487,Customer_270,Maharashtra
+488,Customer_458,Maharashtra
+489,Customer_420,Rajasthan
+490,Customer_9,Tamil Nadu
+491,Customer_372,Gujarat
+492,Customer_408,Rajasthan
+493,Customer_204,Karnataka
+494,Customer_119,Rajasthan
+495,Customer_261,Tamil Nadu
+496,Customer_320,West Bengal
+497,Customer_162,Karnataka
+498,Customer_74,Maharashtra
+499,Customer_106,West Bengal
+500,Customer_344,Maharashtra
+501,Customer_363,Delhi
+502,Customer_450,Tamil Nadu
+503,Customer_230,Gujarat
+504,Customer_324,Karnataka
+505,Customer_138,Tamil Nadu
+506,Customer_236,Rajasthan
+507,Customer_251,Maharashtra
+508,Customer_48,Rajasthan
+509,Customer_255,Delhi
+510,Customer_339,Karnataka
+511,Customer_85,Karnataka
+512,Customer_149,West Bengal
+513,Customer_233,Gujarat
+514,Customer_114,Tamil Nadu
+515,Customer_451,Rajasthan
+516,Customer_483,Delhi
+517,Customer_445,Delhi
+518,Customer_221,Delhi
+519,Customer_11,Gujarat
+520,Customer_67,Gujarat
+218,Customer_218,Rajasthan
+52,Customer_32,Gujarat
+348,Customer_140,Maharashtra
+93,Customer_309,Karnataka
+393,Customer_50,Rajasthan
+464,Customer_58,Gujarat
+454,Customer_409,Karnataka
+474,Customer_257,Rajasthan
+40,Customer_15,Tamil Nadu
+121,Customer_192,Delhi
+225,Customer_294,Delhi
+109,Customer_255,Karnataka
+158,Customer_460,West Bengal
+155,Customer_430,Maharashtra
+514,Customer_238,Tamil Nadu
+471,Customer_170,Rajasthan
+326,Customer_226,Tamil Nadu
+302,Customer_219,Delhi
+226,Customer_196,Tamil Nadu
+124,Customer_28,Gujarat
+439,Customer_269,Maharashtra
+382,Customer_280,Tamil Nadu
+379,Customer_126,Gujarat
+35,Customer_186,Delhi
+170,Customer_332,Gujarat
+250,Customer_472,Maharashtra
+92,Customer_236,West Bengal
+152,Customer_235,Maharashtra
+74,Customer_118,Gujarat
+168,Customer_498,Maharashtra
